@@ -726,6 +726,27 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [LoadBalancerCrossZoneAudit](LoadBalancerCrossZoneAudit/) | Flags multi-zone targets with cross-zone balancing disabled | Yes |
 | [SecretsManagerVersionPruningAudit](SecretsManagerVersionPruningAudit/) | Flags secrets retaining far more old versions than configured | Yes |
 | [APIWebhookOutboundSSRFAudit](APIWebhookOutboundSSRFAudit/) | Flags outbound webhooks allowing unvalidated internal IP targets | Yes |
+| [TokenLeakScout](TokenLeakScout/) | Flags auth tokens passed in the URL query string | Yes |
+| [RetryStormGuard](RetryStormGuard/) | Flags client retries with no jittered backoff | Yes |
+| [CookieScopeSentry](CookieScopeSentry/) | Flags session cookies scoped to the parent domain | Yes |
+| [JWTAlgConfusionWatch](JWTAlgConfusionWatch/) | Flags JWT verifiers vulnerable to algorithm confusion | Yes |
+| [CORSWildcardGuard](CORSWildcardGuard/) | Flags CORS policies allowing credentials with a wildcard origin | Yes |
+| [PasswordResetTokenWatch](PasswordResetTokenWatch/) | Flags password reset tokens with no or excessive expiry | Yes |
+| [SessionTimeoutSentry](SessionTimeoutSentry/) | Flags sessions with no idle timeout configured | Yes |
+| [FileUploadTypeGuard](FileUploadTypeGuard/) | Flags upload endpoints with no content-type allowlist | Yes |
+| [XXEParserWatch](XXEParserWatch/) | Flags XML parsers with external entity expansion enabled | Yes |
+| [DeserializationGuard](DeserializationGuard/) | Flags unsafe deserialization of untrusted input | Yes |
+| [PathTraversalScout](PathTraversalScout/) | Flags file paths built from user input with no validation | Yes |
+| [RateLimitHeaderLeakWatch](RateLimitHeaderLeakWatch/) | Flags rate-limit headers exposing internal infra identifiers | Yes |
+| [AdminEndpointExposureGuard](AdminEndpointExposureGuard/) | Flags public admin routes with no network-level restriction | Yes |
+| [BackupRetentionSentry](BackupRetentionSentry/) | Flags backups retained past the legal maximum period | Yes |
+| [CrossTenantDataScout](CrossTenantDataScout/) | Flags multi-tenant queries missing a tenant ID filter | Yes |
+| [WebhookReplayGuard](WebhookReplayGuard/) | Flags webhook signatures with no timestamp, enabling replay | Yes |
+| [GraphQLBatchingAbuseWatch](GraphQLBatchingAbuseWatch/) | Flags GraphQL servers with no query alias limit | Yes |
+| [EnvFileExposureScout](EnvFileExposureScout/) | Flags .env files reachable via a dotfile-serving web server | Yes |
+| [TypeConfusionGuard](TypeConfusionGuard/) | Flags endpoints with no strict JSON field type validation | Yes |
+| [StaticAssetCacheLeakWatch](StaticAssetCacheLeakWatch/) | Flags cacheable personalized responses missing a Vary header | Yes |
+| [ServiceTokenScopeSentry](ServiceTokenScopeSentry/) | Flags service tokens with no audience restriction | Yes |
 
 ## Getting started
 
