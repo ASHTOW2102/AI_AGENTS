@@ -747,6 +747,26 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [TypeConfusionGuard](TypeConfusionGuard/) | Flags endpoints with no strict JSON field type validation | Yes |
 | [StaticAssetCacheLeakWatch](StaticAssetCacheLeakWatch/) | Flags cacheable personalized responses missing a Vary header | Yes |
 | [ServiceTokenScopeSentry](ServiceTokenScopeSentry/) | Flags service tokens with no audience restriction | Yes |
+| [RobotJointTorqueLimitAudit](RobotJointTorqueLimitAudit/) | Flags robot joints commanded past their rated max torque | Yes |
+| [SLAMLoopClosureDriftAudit](SLAMLoopClosureDriftAudit/) | Flags SLAM pose drift exceeding the acceptable bound | Yes |
+| [RobotEmergencyStopAudit](RobotEmergencyStopAudit/) | Flags missing or too-slow hardware e-stop response | Yes |
+| [SensorFusionTimestampSyncAudit](SensorFusionTimestampSyncAudit/) | Flags sensor timestamp skew beyond the fusion tolerance | Yes |
+| [RobotBatteryThermalAudit](RobotBatteryThermalAudit/) | Flags battery packs running above their safe temperature | Yes |
+| [MotionPlannerCollisionMarginAudit](MotionPlannerCollisionMarginAudit/) | Flags planned paths with clearance below the safety margin | Yes |
+| [ROSTopicQoSAudit](ROSTopicQoSAudit/) | Flags safety-critical ROS topics using best-effort QoS | Yes |
+| [RobotCalibrationDriftAudit](RobotCalibrationDriftAudit/) | Flags sensors uncalibrated past their review interval | Yes |
+| [GripperForceLimitAudit](GripperForceLimitAudit/) | Flags gripper force exceeding the safe limit on fragile objects | Yes |
+| [RobotFirmwareOTARollbackAudit](RobotFirmwareOTARollbackAudit/) | Flags OTA updates with no automatic rollback on failure | Yes |
+| [LidarPointCloudOcclusionAudit](LidarPointCloudOcclusionAudit/) | Flags lidar occlusion exceeding the perception blind-spot budget | Yes |
+| [RobotLocalizationConfidenceAudit](RobotLocalizationConfidenceAudit/) | Flags low localization confidence with no corrective action | Yes |
+| [ActuatorDutyCycleAudit](ActuatorDutyCycleAudit/) | Flags actuators run above their rated duty cycle | Yes |
+| [RobotNetworkLatencyFailsafeAudit](RobotNetworkLatencyFailsafeAudit/) | Flags no failsafe on control-link loss or excess latency | Yes |
+| [PathPlannerDynamicObstacleAudit](PathPlannerDynamicObstacleAudit/) | Flags planners that don't replan for dynamic obstacles | Yes |
+| [RobotArmWorkspaceLimitAudit](RobotArmWorkspaceLimitAudit/) | Flags arms with no software-enforced joint limit stop | Yes |
+| [SwarmRobotCollisionAvoidanceAudit](SwarmRobotCollisionAvoidanceAudit/) | Flags swarms with no inter-robot collision avoidance | Yes |
+| [RobotPowerBudgetAudit](RobotPowerBudgetAudit/) | Flags peak power draw exceeding the power supply rating | Yes |
+| [TeleoperationLatencyAudit](TeleoperationLatencyAudit/) | Flags unsafe teleop latency with no predictive display | Yes |
+| [RobotSoftwareWatchdogAudit](RobotSoftwareWatchdogAudit/) | Flags control software with no watchdog timer | Yes |
 
 ## Getting started
 
