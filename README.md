@@ -767,6 +767,32 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [RobotPowerBudgetAudit](RobotPowerBudgetAudit/) | Flags peak power draw exceeding the power supply rating | Yes |
 | [TeleoperationLatencyAudit](TeleoperationLatencyAudit/) | Flags unsafe teleop latency with no predictive display | Yes |
 | [RobotSoftwareWatchdogAudit](RobotSoftwareWatchdogAudit/) | Flags control software with no watchdog timer | Yes |
+| [CloudVPCPeeringExposureAudit](CloudVPCPeeringExposureAudit/) | Flags transitive routing to untrusted peered VPCs | Yes |
+| [DatabaseQueryPlanCacheAudit](DatabaseQueryPlanCacheAudit/) | Flags databases with query plan caching disabled | Yes |
+| [WebAppClickjackingFrameOptionsAudit](WebAppClickjackingFrameOptionsAudit/) | Flags pages with no frame-busting header or CSP directive | Yes |
+| [ServerlessDeadCodeAudit](ServerlessDeadCodeAudit/) | Flags functions with zero invocations in 90 days | Yes |
+| [ContainerSidecarResourceAudit](ContainerSidecarResourceAudit/) | Flags sidecar containers with no resource requests set | Yes |
+| [KubernetesNamespaceQuotaAudit](KubernetesNamespaceQuotaAudit/) | Flags namespaces with no resource quota configured | Yes |
+| [MessageQueueBackpressureAudit](MessageQueueBackpressureAudit/) | Flags producer throughput outpacing consumers with no backpressure | Yes |
+| [APIIdempotentRetryCollapseAudit](APIIdempotentRetryCollapseAudit/) | Flags expensive endpoints not collapsing concurrent duplicate requests | Yes |
+| [DNSSECValidationAudit](DNSSECValidationAudit/) | Flags resolvers that do not validate DNSSEC signatures | Yes |
+| [OAuthImplicitFlowAudit](OAuthImplicitFlowAudit/) | Flags clients still using the deprecated OAuth implicit flow | Yes |
+| [WebAppPermissionsPolicyAudit](WebAppPermissionsPolicyAudit/) | Flags sensitive browser API use with no Permissions-Policy header | Yes |
+| [CloudSecurityGroupOverlapAudit](CloudSecurityGroupOverlapAudit/) | Flags admin ports open to 0.0.0.0/0 | Yes |
+| [DatabaseConnectionStringRotationAudit](DatabaseConnectionStringRotationAudit/) | Flags connection credentials rotated less often than policy requires | Yes |
+| [LoadBalancerIdleTimeoutAudit](LoadBalancerIdleTimeoutAudit/) | Flags LB idle timeout not shorter than backend keep-alive | Yes |
+| [GitSubmoduleIntegrityAudit](GitSubmoduleIntegrityAudit/) | Flags submodules not pinned to a fixed commit SHA | Yes |
+| [FeatureFlagTargetingOverlapAudit](FeatureFlagTargetingOverlapAudit/) | Flags flags with conflicting targeting rules | Yes |
+| [SearchIndexShardImbalanceAudit](SearchIndexShardImbalanceAudit/) | Flags search indexes with significantly imbalanced shard sizes | Yes |
+| [MobileAppBiometricFallbackAudit](MobileAppBiometricFallbackAudit/) | Flags biometric auth falling back to a weak PIN | Yes |
+| [ServiceMeshJWTAudienceAudit](ServiceMeshJWTAudienceAudit/) | Flags JWT validation that skips the audience claim | Yes |
+| [CloudResourceTagComplianceAudit](CloudResourceTagComplianceAudit/) | Flags resources missing required organizational tags | Yes |
+| [APIAuthenticationBypassHeaderAudit](APIAuthenticationBypassHeaderAudit/) | Flags trusted internal headers not stripped at the public edge | Yes |
+| [ContainerImageBaseEOLAudit](ContainerImageBaseEOLAudit/) | Flags images built on a base image past its end-of-life date | Yes |
+| [DatabaseIndexUnusedAudit](DatabaseIndexUnusedAudit/) | Flags indexes with zero scans in the last 30 days | Yes |
+| [WebAppSubdomainTakeoverLinkAudit](WebAppSubdomainTakeoverLinkAudit/) | Flags pages linking to a deprovisioned, claimable subdomain | Yes |
+| [QueueConsumerLagAudit](QueueConsumerLagAudit/) | Flags queue backlogs exceeding the acceptable maximum | Yes |
+| [SecretsScanningPreCommitAudit](SecretsScanningPreCommitAudit/) | Flags repositories with no pre-commit secret scanning | Yes |
 
 ## Getting started
 
