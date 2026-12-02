@@ -793,6 +793,26 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [WebAppSubdomainTakeoverLinkAudit](WebAppSubdomainTakeoverLinkAudit/) | Flags pages linking to a deprovisioned, claimable subdomain | Yes |
 | [QueueConsumerLagAudit](QueueConsumerLagAudit/) | Flags queue backlogs exceeding the acceptable maximum | Yes |
 | [SecretsScanningPreCommitAudit](SecretsScanningPreCommitAudit/) | Flags repositories with no pre-commit secret scanning | Yes |
+| [APIBulkExportRateAudit](APIBulkExportRateAudit/) | Flags bulk-export endpoints with no rate limiting | Yes |
+| [CloudLoadBalancerWAFCoverageAudit](CloudLoadBalancerWAFCoverageAudit/) | Flags internet-facing load balancers with no WAF attached | Yes |
+| [DatabaseShardKeyHotspotAudit](DatabaseShardKeyHotspotAudit/) | Flags shard keys with lower cardinality than the shard count | Yes |
+| [ServerlessVPCConnectivityAudit](ServerlessVPCConnectivityAudit/) | Flags functions needing VPC access with no VPC attachment | Yes |
+| [ContainerNetworkPolicyDefaultDenyAudit](ContainerNetworkPolicyDefaultDenyAudit/) | Flags namespaces with no default-deny network policy | Yes |
+| [KubernetesClusterAutoscalerAudit](KubernetesClusterAutoscalerAudit/) | Flags clusters with no cluster autoscaler enabled | Yes |
+| [MessageQueueEncryptionInTransitAudit](MessageQueueEncryptionInTransitAudit/) | Flags queues with no encryption in transit | Yes |
+| [APIGatewayCachePoisoningAudit](APIGatewayCachePoisoningAudit/) | Flags cache keys built from an unvalidated Host header | Yes |
+| [DNSOverHTTPSEnforcementAudit](DNSOverHTTPSEnforcementAudit/) | Flags networks allowing arbitrary DNS-over-HTTPS resolvers | Yes |
+| [OAuthRefreshTokenRotationAudit](OAuthRefreshTokenRotationAudit/) | Flags refresh tokens that are not rotated on use | Yes |
+| [WebAppSameSiteCookieAudit](WebAppSameSiteCookieAudit/) | Flags session cookies set with SameSite=None | Yes |
+| [CloudLogRetentionGapAudit](CloudLogRetentionGapAudit/) | Flags log retention below the organization's minimum | Yes |
+| [DatabaseSchemaMigrationRollbackAudit](DatabaseSchemaMigrationRollbackAudit/) | Flags destructive migrations shipped with no rollback script | Yes |
+| [LoadBalancerHealthCheckGracePeriodAudit](LoadBalancerHealthCheckGracePeriodAudit/) | Flags grace periods shorter than app startup time | Yes |
+| [GitForcePushProtectionAudit](GitForcePushProtectionAudit/) | Flags shared feature branches that allow force pushes | Yes |
+| [FeatureFlagEnvironmentLeakAudit](FeatureFlagEnvironmentLeakAudit/) | Flags non-production flags enabled in production | Yes |
+| [SearchQueryTimeoutAudit](SearchQueryTimeoutAudit/) | Flags search services with no per-query timeout | Yes |
+| [MobileAppScreenshotProtectionAudit](MobileAppScreenshotProtectionAudit/) | Flags sensitive screens with no screenshot protection | Yes |
+| [ServiceMeshmTLSCertExpiryAudit](ServiceMeshmTLSCertExpiryAudit/) | Flags mTLS certs inside their expiry warning window | Yes |
+| [APIClientCertificateRevocationAudit](APIClientCertificateRevocationAudit/) | Flags mTLS configs that skip client cert revocation checks | Yes |
 
 ## Getting started
 
