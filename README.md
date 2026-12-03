@@ -813,6 +813,33 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [MobileAppScreenshotProtectionAudit](MobileAppScreenshotProtectionAudit/) | Flags sensitive screens with no screenshot protection | Yes |
 | [ServiceMeshmTLSCertExpiryAudit](ServiceMeshmTLSCertExpiryAudit/) | Flags mTLS certs inside their expiry warning window | Yes |
 | [APIClientCertificateRevocationAudit](APIClientCertificateRevocationAudit/) | Flags mTLS configs that skip client cert revocation checks | Yes |
+| [APIFieldLevelEncryptionAudit](APIFieldLevelEncryptionAudit/) | Flags PII fields with no field-level encryption | Yes |
+| [CloudNATGatewayFailoverAudit](CloudNATGatewayFailoverAudit/) | Flags single-AZ NAT gateways with no redundant gateway | Yes |
+| [DatabaseAutovacuumThresholdAudit](DatabaseAutovacuumThresholdAudit/) | Flags dead tuple percentage exceeding the autovacuum threshold | Yes |
+| [WebAppAutocompletePasswordFieldAudit](WebAppAutocompletePasswordFieldAudit/) | Flags password fields with autocomplete left fully open | Yes |
+| [ServerlessProvisionedConcurrencyAudit](ServerlessProvisionedConcurrencyAudit/) | Flags latency-sensitive functions with no provisioned concurrency | Yes |
+| [ContainerHostNamespaceAudit](ContainerHostNamespaceAudit/) | Flags containers sharing the host's PID or network namespace | Yes |
+| [KubernetesEtcdBackupAudit](KubernetesEtcdBackupAudit/) | Flags clusters with no etcd backup configured | Yes |
+| [MessageQueuePartitionSkewAudit](MessageQueuePartitionSkewAudit/) | Flags topics with significantly skewed partition load | Yes |
+| [APIVersionSunsetNotificationAudit](APIVersionSunsetNotificationAudit/) | Flags sunset API versions giving clients no advance notice | Yes |
+| [DNSTTLMisconfigurationAudit](DNSTTLMisconfigurationAudit/) | Flags TTLs too high for the intended fast failover | Yes |
+| [OAuthStateParameterAudit](OAuthStateParameterAudit/) | Flags authorization code flows that skip state validation | Yes |
+| [WebAppClientSideRoutingAuthAudit](WebAppClientSideRoutingAuthAudit/) | Flags SPA route auth with no matching API-side enforcement | Yes |
+| [CloudCostAnomalyDetectionAudit](CloudCostAnomalyDetectionAudit/) | Flags accounts with no cost anomaly detection configured | Yes |
+| [DatabaseIdleInTransactionAudit](DatabaseIdleInTransactionAudit/) | Flags databases with no idle-in-transaction timeout | Yes |
+| [LoadBalancerConnectionDrainAudit](LoadBalancerConnectionDrainAudit/) | Flags load balancers with no connection draining enabled | Yes |
+| [GitLargeFileHistoryAudit](GitLargeFileHistoryAudit/) | Flags oversized history blobs with no Git LFS in use | Yes |
+| [FeatureFlagStickyBucketingAudit](FeatureFlagStickyBucketingAudit/) | Flags percentage rollouts with no sticky bucketing | Yes |
+| [SearchQueryResultCountLimitAudit](SearchQueryResultCountLimitAudit/) | Flags search services with no max result count enforced | Yes |
+| [MobileAppInsecureRandomAudit](MobileAppInsecureRandomAudit/) | Flags security tokens generated with a non-crypto RNG | Yes |
+| [ServiceMeshSidecarInjectionAudit](ServiceMeshSidecarInjectionAudit/) | Flags mesh-managed namespaces with sidecar injection disabled | Yes |
+| [CloudKeyPairReuseAudit](CloudKeyPairReuseAudit/) | Flags SSH key pairs shared across multiple environments | Yes |
+| [APIHeaderInjectionAudit](APIHeaderInjectionAudit/) | Flags unsanitized user input reflected into response headers | Yes |
+| [ContainerImageLayerCacheAudit](ContainerImageLayerCacheAudit/) | Flags Dockerfiles that bust the layer cache on every code change | Yes |
+| [DatabaseReplicationTopologyAudit](DatabaseReplicationTopologyAudit/) | Flags HA databases with zero configured replicas | Yes |
+| [WebAppLogoutInvalidationAudit](WebAppLogoutInvalidationAudit/) | Flags logout flows that don't invalidate the session server-side | Yes |
+| [QueueMessageSizeLimitAudit](QueueMessageSizeLimitAudit/) | Flags queues with no enforced maximum message size | Yes |
+| [SecretsEnvironmentVariableInheritanceAudit](SecretsEnvironmentVariableInheritanceAudit/) | Flags child processes inheriting a secret-bearing full environment | Yes |
 
 ## Getting started
 
