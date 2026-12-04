@@ -840,6 +840,35 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [WebAppLogoutInvalidationAudit](WebAppLogoutInvalidationAudit/) | Flags logout flows that don't invalidate the session server-side | Yes |
 | [QueueMessageSizeLimitAudit](QueueMessageSizeLimitAudit/) | Flags queues with no enforced maximum message size | Yes |
 | [SecretsEnvironmentVariableInheritanceAudit](SecretsEnvironmentVariableInheritanceAudit/) | Flags child processes inheriting a secret-bearing full environment | Yes |
+| [CloudIAMWildcardPermissionAudit](CloudIAMWildcardPermissionAudit/) | Flags IAM policies that grant wildcard actions or resources | Yes |
+| [ContainerRootfsWritableAudit](ContainerRootfsWritableAudit/) | Flags containers running with a writable root filesystem | Yes |
+| [MobileAppCertificatePinningAudit](MobileAppCertificatePinningAudit/) | Flags mobile network clients with no TLS certificate pinning | Yes |
+| [LoadBalancerHealthCheckIntervalAudit](LoadBalancerHealthCheckIntervalAudit/) | Flags health check intervals too slow to detect failed backends | Yes |
+| [APIBatchEndpointAuthAudit](APIBatchEndpointAuthAudit/) | Flags batch endpoints skipping per-item authorization checks | Yes |
+| [SecretsRotationAudit](SecretsRotationAudit/) | Flags secrets that have exceeded their max rotation age | Yes |
+| [APITokenLeakageInLogsAudit](APITokenLeakageInLogsAudit/) | Flags request logging that records raw auth tokens in plaintext | Yes |
+| [WebAppClickjackingFrameAudit](WebAppClickjackingFrameAudit/) | Flags responses missing frame-busting headers, enabling clickjacking | Yes |
+| [DatabaseForeignKeyMissingIndexAudit](DatabaseForeignKeyMissingIndexAudit/) | Flags foreign key columns with no supporting index | Yes |
+| [MessageQueueVisibilityTimeoutAudit](MessageQueueVisibilityTimeoutAudit/) | Flags visibility timeouts shorter than typical processing time | Yes |
+| [ServerlessColdStartLatencyAudit](ServerlessColdStartLatencyAudit/) | Flags functions whose cold start latency exceeds threshold | Yes |
+| [FeatureFlagStaleFlagAudit](FeatureFlagStaleFlagAudit/) | Flags fully-rolled-out flags past their cleanup grace period | Yes |
+| [ServiceMeshRetryStormAudit](ServiceMeshRetryStormAudit/) | Flags retry policies with no budget cap, risking retry storms | Yes |
+| [CloudSnapshotRetentionPolicyAudit](CloudSnapshotRetentionPolicyAudit/) | Flags snapshots with no retention policy configured | Yes |
+| [DatabaseIndexFragmentationAudit](DatabaseIndexFragmentationAudit/) | Flags indexes whose fragmentation exceeds the rebuild threshold | Yes |
+| [CloudCostUntaggedResourceAudit](CloudCostUntaggedResourceAudit/) | Flags resources with no cost allocation tags | Yes |
+| [FeatureFlagOrphanedFlagAudit](FeatureFlagOrphanedFlagAudit/) | Flags flags with no references found in the codebase | Yes |
+| [SearchQuerySyntaxInjectionAudit](SearchQuerySyntaxInjectionAudit/) | Flags search queries built via unescaped string interpolation | Yes |
+| [MobileAppScreenshotRedactionAudit](MobileAppScreenshotRedactionAudit/) | Flags sensitive screens with no screenshot redaction enabled | Yes |
+| [QueueConsumerIdempotencyAudit](QueueConsumerIdempotencyAudit/) | Flags consumers with no idempotency check for redelivered messages | Yes |
+| [APIGraphQLBatchQueryAbuseAudit](APIGraphQLBatchQueryAbuseAudit/) | Flags GraphQL endpoints allowing unbounded batched operations | Yes |
+| [WebAppIframeSandboxAudit](WebAppIframeSandboxAudit/) | Flags iframes embedding untrusted content with no sandbox attribute | Yes |
+| [DatabaseConnectionPoolSaturationAudit](DatabaseConnectionPoolSaturationAudit/) | Flags connection pools approaching saturation | Yes |
+| [ServerlessReservedConcurrencyAudit](ServerlessReservedConcurrencyAudit/) | Flags critical functions with no reserved concurrency limit | Yes |
+| [GitSubmoduleUntrustedURLAudit](GitSubmoduleUntrustedURLAudit/) | Flags git submodules pointing at non-HTTPS remote URLs | Yes |
+| [CloudLoadBalancerIdleTimeoutAudit](CloudLoadBalancerIdleTimeoutAudit/) | Flags LB idle timeouts shorter than backend keep-alive | Yes |
+| [MobileAppBackgroundDataLeakAudit](MobileAppBackgroundDataLeakAudit/) | Flags sensitive data visible in app-switcher snapshots | Yes |
+| [QueueMessageOrderingAudit](QueueMessageOrderingAudit/) | Flags strict-ordering queues configured as non-FIFO | Yes |
+| [SecretsHardcodedInCIConfigAudit](SecretsHardcodedInCIConfigAudit/) | Flags CI/CD configs containing hardcoded credentials | Yes |
 
 ## Getting started
 
