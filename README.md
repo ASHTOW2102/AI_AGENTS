@@ -869,6 +869,30 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [MobileAppBackgroundDataLeakAudit](MobileAppBackgroundDataLeakAudit/) | Flags sensitive data visible in app-switcher snapshots | Yes |
 | [QueueMessageOrderingAudit](QueueMessageOrderingAudit/) | Flags strict-ordering queues configured as non-FIFO | Yes |
 | [SecretsHardcodedInCIConfigAudit](SecretsHardcodedInCIConfigAudit/) | Flags CI/CD configs containing hardcoded credentials | Yes |
+| [APISoftDeleteBypassAudit](APISoftDeleteBypassAudit/) | Flags endpoints allowing hard-delete to bypass the soft-delete flag | Yes |
+| [DatabaseTableBloatAudit](DatabaseTableBloatAudit/) | Flags tables whose dead-row ratio exceeds the bloat threshold | Yes |
+| [CloudRouteTablePropagationAudit](CloudRouteTablePropagationAudit/) | Flags route propagation enabled from a non-allowlisted source | Yes |
+| [MessageQueuePoisonPillAudit](MessageQueuePoisonPillAudit/) | Flags queues with no max receive count/dead-letter redirect | Yes |
+| [ServerlessEnvVarSecretAudit](ServerlessEnvVarSecretAudit/) | Flags functions storing secrets as plaintext env variables | Yes |
+| [LoadBalancerTLSVersionAudit](LoadBalancerTLSVersionAudit/) | Flags listeners still permitting deprecated TLS 1.0/1.1 | Yes |
+| [FeatureFlagTargetingRuleConflictAudit](FeatureFlagTargetingRuleConflictAudit/) | Flags flags with overlapping, unprioritized targeting rules | Yes |
+| [CloudObjectVersioningAudit](CloudObjectVersioningAudit/) | Flags critical-data buckets with object versioning disabled | Yes |
+| [DatabaseDeadlockRateAudit](DatabaseDeadlockRateAudit/) | Flags databases whose deadlock rate exceeds the threshold | Yes |
+| [OAuthPKCEMissingAudit](OAuthPKCEMissingAudit/) | Flags public OAuth clients that omit PKCE | Yes |
+| [CloudCostReservedInstanceCoverageAudit](CloudCostReservedInstanceCoverageAudit/) | Flags accounts with an excessive on-demand spend ratio | Yes |
+| [LoadBalancerSSLCertExpiryAudit](LoadBalancerSSLCertExpiryAudit/) | Flags SSL/TLS certificates expiring within the warning window | Yes |
+| [GitTagImmutabilityAudit](GitTagImmutabilityAudit/) | Flags repositories with no tag protection rules | Yes |
+| [SecretsVaultLeaseExpiryAudit](SecretsVaultLeaseExpiryAudit/) | Flags vault leases past TTL that were never renewed | Yes |
+| [WebAppStrictTransportSubdomainAudit](WebAppStrictTransportSubdomainAudit/) | Flags HSTS headers omitting includeSubDomains | Yes |
+| [ContainerAppArmorProfileAudit](ContainerAppArmorProfileAudit/) | Flags containers running with AppArmor profile unconfined | Yes |
+| [MobileAppPasteboardExpiryAudit](MobileAppPasteboardExpiryAudit/) | Flags sensitive clipboard writes with no expiry set | Yes |
+| [GitLFSOrphanedObjectAudit](GitLFSOrphanedObjectAudit/) | Flags LFS objects with no reachable referencing commit | Yes |
+| [SearchQueryCircuitBreakerAudit](SearchQueryCircuitBreakerAudit/) | Flags search clients with no circuit breaker configured | Yes |
+| [ServiceMeshShadowTrafficAudit](ServiceMeshShadowTrafficAudit/) | Flags unsanitized production traffic mirrored to non-prod | Yes |
+| [APIConditionalRequestETagAudit](APIConditionalRequestETagAudit/) | Flags endpoints not validating If-Match ETag on updates | Yes |
+| [DNSDNSSECValidationAudit](DNSDNSSECValidationAudit/) | Flags DNSSEC signing enabled without resolver validation enforced | Yes |
+| [WebAppReportingAPIEndpointAudit](WebAppReportingAPIEndpointAudit/) | Flags public reporting endpoints with no rate limiting | Yes |
+| [KubernetesHPAThrashingAudit](KubernetesHPAThrashingAudit/) | Flags HPAs with no stabilization window, risking scale thrashing | Yes |
 
 ## Getting started
 
