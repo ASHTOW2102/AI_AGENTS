@@ -893,6 +893,27 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [DNSDNSSECValidationAudit](DNSDNSSECValidationAudit/) | Flags DNSSEC signing enabled without resolver validation enforced | Yes |
 | [WebAppReportingAPIEndpointAudit](WebAppReportingAPIEndpointAudit/) | Flags public reporting endpoints with no rate limiting | Yes |
 | [KubernetesHPAThrashingAudit](KubernetesHPAThrashingAudit/) | Flags HPAs with no stabilization window, risking scale thrashing | Yes |
+| [APIRequestCoalescingAudit](APIRequestCoalescingAudit/) | Flags high-traffic read endpoints with no request coalescing | Yes |
+| [WebAppCookiePrefixAudit](WebAppCookiePrefixAudit/) | Flags sensitive cookies omitting the __Secure-/__Host- prefix | Yes |
+| [CloudSecurityGroupOverpermissiveAudit](CloudSecurityGroupOverpermissiveAudit/) | Flags sensitive ports open to 0.0.0.0/0 | Yes |
+| [ContainerSysctlOverrideAudit](ContainerSysctlOverrideAudit/) | Flags containers overriding non-namespaced kernel sysctls | Yes |
+| [KubernetesServiceAccountTokenAutomountAudit](KubernetesServiceAccountTokenAutomountAudit/) | Flags pods automounting SA tokens without calling the API | Yes |
+| [MessageQueueBatchAckAudit](MessageQueueBatchAckAudit/) | Flags consumers acking entire batches, dropping failed messages | Yes |
+| [DatabaseAutoincrementExhaustionAudit](DatabaseAutoincrementExhaustionAudit/) | Flags auto-increment columns nearing their type's max value | Yes |
+| [LoadBalancerXFFTrustAudit](LoadBalancerXFFTrustAudit/) | Flags backends trusting X-Forwarded-For without LB stripping | Yes |
+| [GitPreReceiveHookBypassAudit](GitPreReceiveHookBypassAudit/) | Flags pre-receive hooks that admins can bypass | Yes |
+| [FeatureFlagPercentageRoundingAudit](FeatureFlagPercentageRoundingAudit/) | Flags targeting rule percentages that don't sum to 100 | Yes |
+| [SearchIndexAliasSwapAudit](SearchIndexAliasSwapAudit/) | Flags alias swaps performed without document count validation | Yes |
+| [ServerlessFunctionLayerBloatAudit](ServerlessFunctionLayerBloatAudit/) | Flags function layers exceeding the recommended size threshold | Yes |
+| [CloudKMSKeyRotationAudit](CloudKMSKeyRotationAudit/) | Flags customer-managed KMS keys with rotation disabled | Yes |
+| [APIResponseHeaderLeakAudit](APIResponseHeaderLeakAudit/) | Flags responses leaking internal details via headers | Yes |
+| [WebAppLocalStorageTokenAudit](WebAppLocalStorageTokenAudit/) | Flags auth tokens stored in localStorage/sessionStorage | Yes |
+| [MobileAppBiometricDowngradeAudit](MobileAppBiometricDowngradeAudit/) | Flags silent biometric-to-weaker-auth fallback with no notice | Yes |
+| [DNSSubdomainTakeoverAudit](DNSSubdomainTakeoverAudit/) | Flags CNAMEs pointing at deprovisioned third-party endpoints | Yes |
+| [OAuthTokenAudienceValidationAudit](OAuthTokenAudienceValidationAudit/) | Flags resource servers not validating the token aud claim | Yes |
+| [CloudCostSpotInterruptionAudit](CloudCostSpotInterruptionAudit/) | Flags spot-instance workloads with no interruption handler | Yes |
+| [ServiceMeshJWTIssuerAudit](ServiceMeshJWTIssuerAudit/) | Flags JWTs accepted from issuers off the trusted allowlist | Yes |
+| [DatabasePartitionKeySkewAudit](DatabasePartitionKeySkewAudit/) | Flags partitions heavily skewed above the average row count | Yes |
 
 ## Getting started
 
