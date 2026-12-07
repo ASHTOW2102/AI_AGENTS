@@ -937,6 +937,34 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [CloudCostDataTransferAudit](CloudCostDataTransferAudit/) | Flags cross-region/AZ data transfer cost above the alert threshold | Yes |
 | [GitSubmoduleSubmoduleLoopAudit](GitSubmoduleSubmoduleLoopAudit/) | Flags submodule dependency graphs containing a cycle | Yes |
 | [SecretsBrokerAccessLoggingAudit](SecretsBrokerAccessLoggingAudit/) | Flags secrets brokers with access audit logging disabled | Yes |
+| [APIRequestReplayNonceAudit](APIRequestReplayNonceAudit/) | Flags signed-request endpoints that don't track seen nonces | Yes |
+| [WebAppSubdomainCookieScopeAudit](WebAppSubdomainCookieScopeAudit/) | Flags session cookies overscoped to a parent domain | Yes |
+| [DatabaseQueryPlannerStatsAgeAudit](DatabaseQueryPlannerStatsAgeAudit/) | Flags tables with stale query planner statistics | Yes |
+| [CloudNetworkACLOrderingAudit](CloudNetworkACLOrderingAudit/) | Flags ACLs where a deny rule shadows a later allow rule | Yes |
+| [ContainerLivenessProbeMissingAudit](ContainerLivenessProbeMissingAudit/) | Flags containers with no liveness probe configured | Yes |
+| [KubernetesClusterRoleBindingWildcardAudit](KubernetesClusterRoleBindingWildcardAudit/) | Flags ClusterRoleBindings granting wildcard perms to broad subjects | Yes |
+| [MessageQueueEncryptionAtRestAudit](MessageQueueEncryptionAtRestAudit/) | Flags queues with encryption at rest disabled | Yes |
+| [ServerlessVPCConfigLatencyAudit](ServerlessVPCConfigLatencyAudit/) | Flags VPC-attached functions with no warm ENI pool | Yes |
+| [MobileAppWebViewJSInterfaceAudit](MobileAppWebViewJSInterfaceAudit/) | Flags WebViews exposing a JS bridge while loading untrusted content | Yes |
+| [LoadBalancerMultiAZDistributionAudit](LoadBalancerMultiAZDistributionAudit/) | Flags targets concentrated in a single availability zone | Yes |
+| [GitHistoryRewriteForcePushAudit](GitHistoryRewriteForcePushAudit/) | Flags repos permitting force-push to the default branch | Yes |
+| [FeatureFlagDefaultValueMismatchAudit](FeatureFlagDefaultValueMismatchAudit/) | Flags client fallback defaults that mismatch the off-state value | Yes |
+| [SearchQueryHighlightInjectionAudit](SearchQueryHighlightInjectionAudit/) | Flags search highlighters rendering unescaped matched terms | Yes |
+| [ServiceMeshAuthorizationPolicyDefaultDenyAudit](ServiceMeshAuthorizationPolicyDefaultDenyAudit/) | Flags namespaces with no default-deny authorization policy | Yes |
+| [CloudBillingAnomalyAlertAudit](CloudBillingAnomalyAlertAudit/) | Flags spend spikes with no billing anomaly alert configured | Yes |
+| [APIRequestBodySizeLimitAudit](APIRequestBodySizeLimitAudit/) | Flags endpoints with no maximum request body size enforced | Yes |
+| [WebAppWebSocketOriginValidationAudit](WebAppWebSocketOriginValidationAudit/) | Flags WebSocket servers not validating the Origin header | Yes |
+| [DatabaseReplicationSlotLagAudit](DatabaseReplicationSlotLagAudit/) | Flags replication slots retaining excessive WAL | Yes |
+| [DNSNegativeCachingTTLAudit](DNSNegativeCachingTTLAudit/) | Flags SOA negative caching TTLs set too high | Yes |
+| [OAuthRefreshTokenReuseDetectionAudit](OAuthRefreshTokenReuseDetectionAudit/) | Flags rotating refresh tokens with no reuse detection | Yes |
+| [CloudCostCommitmentUtilizationAudit](CloudCostCommitmentUtilizationAudit/) | Flags commitments with utilization below the acceptable minimum | Yes |
+| [LoadBalancerRequestRoutingLoopAudit](LoadBalancerRequestRoutingLoopAudit/) | Flags routing rules that forward back to their own listener | Yes |
+| [GitHookInjectionAudit](GitHookInjectionAudit/) | Flags repos auto-installing tracked hooks with no review | Yes |
+| [SecretsDynamicCredentialTTLAudit](SecretsDynamicCredentialTTLAudit/) | Flags dynamic credentials with TTL exceeding the recommended max | Yes |
+| [ContainerImageSignatureVerificationAudit](ContainerImageSignatureVerificationAudit/) | Flags clusters not enforcing image signature verification | Yes |
+| [KubernetesNetworkPolicyDefaultAllowAudit](KubernetesNetworkPolicyDefaultAllowAudit/) | Flags namespaces with no default-deny NetworkPolicy | Yes |
+| [MessageQueueCrossRegionReplicationAudit](MessageQueueCrossRegionReplicationAudit/) | Flags residency-restricted queues with cross-region replication | Yes |
+| [ServerlessColdStartConcurrencyBurstAudit](ServerlessColdStartConcurrencyBurstAudit/) | Flags functions whose peak concurrency exceeds the burst limit | Yes |
 
 ## Getting started
 
