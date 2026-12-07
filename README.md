@@ -914,6 +914,29 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [CloudCostSpotInterruptionAudit](CloudCostSpotInterruptionAudit/) | Flags spot-instance workloads with no interruption handler | Yes |
 | [ServiceMeshJWTIssuerAudit](ServiceMeshJWTIssuerAudit/) | Flags JWTs accepted from issuers off the trusted allowlist | Yes |
 | [DatabasePartitionKeySkewAudit](DatabasePartitionKeySkewAudit/) | Flags partitions heavily skewed above the average row count | Yes |
+| [APIWebhookSignatureReplayAudit](APIWebhookSignatureReplayAudit/) | Flags webhooks validating signature but not timestamp/nonce | Yes |
+| [WebAppFaviconHijackAudit](WebAppFaviconHijackAudit/) | Flags favicons served from a swappable third-party origin | Yes |
+| [DatabaseVacuumFreezeAgeAudit](DatabaseVacuumFreezeAgeAudit/) | Flags tables approaching the transaction ID wraparound limit | Yes |
+| [CloudVPCPeeringTransitiveAccessAudit](CloudVPCPeeringTransitiveAccessAudit/) | Flags peering configs relying on unsupported transitive routing | Yes |
+| [ContainerAddedCapabilityAudit](ContainerAddedCapabilityAudit/) | Flags undocumented added Linux capabilities on containers | Yes |
+| [KubernetesAdmissionWebhookFailurePolicyAudit](KubernetesAdmissionWebhookFailurePolicyAudit/) | Flags admission webhooks using failurePolicy: Ignore | Yes |
+| [MessageQueueFanoutAmplificationAudit](MessageQueueFanoutAmplificationAudit/) | Flags topics whose subscriber fanout exceeds the recommended max | Yes |
+| [ServerlessDeadLetterQueueMissingAudit](ServerlessDeadLetterQueueMissingAudit/) | Flags async functions with no dead-letter queue configured | Yes |
+| [MobileAppExportedComponentAudit](MobileAppExportedComponentAudit/) | Flags exported Android components with no required permission | Yes |
+| [LoadBalancerTargetDeregistrationDelayAudit](LoadBalancerTargetDeregistrationDelayAudit/) | Flags deregistration delays shorter than client request timeouts | Yes |
+| [GitCommitEmailSpoofingAudit](GitCommitEmailSpoofingAudit/) | Flags repos accepting unsigned commits with unverified authors | Yes |
+| [FeatureFlagCrossEnvironmentBleedAudit](FeatureFlagCrossEnvironmentBleedAudit/) | Flags shared flags with no environment key scoping | Yes |
+| [SearchIndexMappingExplosionAudit](SearchIndexMappingExplosionAudit/) | Flags dynamic mapping with no total fields limit | Yes |
+| [ServiceMeshDestinationRuleConflictAudit](ServiceMeshDestinationRuleConflictAudit/) | Flags multiple destination rules targeting the same host | Yes |
+| [CloudCostIdleResourceAudit](CloudCostIdleResourceAudit/) | Flags resources idle past the grace period, wasting spend | Yes |
+| [APIGRPCDeadlineMissingAudit](APIGRPCDeadlineMissingAudit/) | Flags gRPC calls made with no deadline set | Yes |
+| [WebAppUpgradeInsecureRequestsAudit](WebAppUpgradeInsecureRequestsAudit/) | Flags HTTPS pages loading HTTP subresources with no upgrade directive | Yes |
+| [DatabaseLockEscalationAudit](DatabaseLockEscalationAudit/) | Flags queries whose row locks risk escalating to a table lock | Yes |
+| [DNSMXRecordSPFAlignmentAudit](DNSMXRecordSPFAlignmentAudit/) | Flags MX hosts not covered by the domain's SPF record | Yes |
+| [OAuthImplicitFlowDeprecatedAudit](OAuthImplicitFlowDeprecatedAudit/) | Flags clients still using the deprecated implicit grant flow | Yes |
+| [CloudCostDataTransferAudit](CloudCostDataTransferAudit/) | Flags cross-region/AZ data transfer cost above the alert threshold | Yes |
+| [GitSubmoduleSubmoduleLoopAudit](GitSubmoduleSubmoduleLoopAudit/) | Flags submodule dependency graphs containing a cycle | Yes |
+| [SecretsBrokerAccessLoggingAudit](SecretsBrokerAccessLoggingAudit/) | Flags secrets brokers with access audit logging disabled | Yes |
 
 ## Getting started
 
