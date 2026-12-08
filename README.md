@@ -1,6 +1,6 @@
 # 🤖 AI_AGENTS
 
-A growing collection of practical, self-contained AI agents built with Python.
+A growing collection of practical, self-contained AI agents built with Python, each a standalone `audit()` check with its own tests.
 
 ## Agent catalog
 
