@@ -965,6 +965,30 @@ A growing collection of practical, self-contained AI agents built with Python.
 | [KubernetesNetworkPolicyDefaultAllowAudit](KubernetesNetworkPolicyDefaultAllowAudit/) | Flags namespaces with no default-deny NetworkPolicy | Yes |
 | [MessageQueueCrossRegionReplicationAudit](MessageQueueCrossRegionReplicationAudit/) | Flags residency-restricted queues with cross-region replication | Yes |
 | [ServerlessColdStartConcurrencyBurstAudit](ServerlessColdStartConcurrencyBurstAudit/) | Flags functions whose peak concurrency exceeds the burst limit | Yes |
+| [APIEndpointVersionDeprecationNoticeAudit](APIEndpointVersionDeprecationNoticeAudit/) | Flags past-sunset endpoints returning no deprecation header | Yes |
+| [WebAppPostMessageOriginAudit](WebAppPostMessageOriginAudit/) | Flags postMessage listeners that don't validate event.origin | Yes |
+| [DatabaseColumnTypeMismatchAudit](DatabaseColumnTypeMismatchAudit/) | Flags foreign keys whose type mismatches the referenced column | Yes |
+| [CloudCustomerManagedKeyFallbackAudit](CloudCustomerManagedKeyFallbackAudit/) | Flags encryption that silently falls back off a customer-managed key | Yes |
+| [ContainerInitContainerRetryBackoffAudit](ContainerInitContainerRetryBackoffAudit/) | Flags init containers with no restart backoff configured | Yes |
+| [KubernetesEphemeralVolumeQuotaAudit](KubernetesEphemeralVolumeQuotaAudit/) | Flags pods using ephemeral storage with no limit set | Yes |
+| [MessageQueueRedriveLoopAudit](MessageQueueRedriveLoopAudit/) | Flags DLQ redrive policies pointing back at the source queue | Yes |
+| [ServerlessAliasTrafficShiftingAudit](ServerlessAliasTrafficShiftingAudit/) | Flags deployments shifting 100% of traffic with no canary period | Yes |
+| [MobileAppDeepLinkIntentFilterAudit](MobileAppDeepLinkIntentFilterAudit/) | Flags deep link intent filters omitting autoVerify | Yes |
+| [LoadBalancerListenerCertificateChainAudit](LoadBalancerListenerCertificateChainAudit/) | Flags listeners serving a leaf cert with no intermediate chain | Yes |
+| [GitWorktreeStaleLockAudit](GitWorktreeStaleLockAudit/) | Flags index.lock files left behind by a crashed process | Yes |
+| [FeatureFlagMultiArmedRolloutAudit](FeatureFlagMultiArmedRolloutAudit/) | Flags multi-variant rollouts with no significance threshold | Yes |
+| [SearchQueryBoostManipulationAudit](SearchQueryBoostManipulationAudit/) | Flags unrestricted user-supplied search boost parameters | Yes |
+| [ServiceMeshEgressGatewayBypassAudit](ServiceMeshEgressGatewayBypassAudit/) | Flags workloads able to bypass the mesh egress gateway | Yes |
+| [CloudResourcePolicyDriftAudit](CloudResourcePolicyDriftAudit/) | Flags resources whose live config has drifted from IaC | Yes |
+| [APIGraphQLAliasOverloadAudit](APIGraphQLAliasOverloadAudit/) | Flags GraphQL endpoints allowing unbounded field aliasing | Yes |
+| [WebAppServiceWorkerScopeAudit](WebAppServiceWorkerScopeAudit/) | Flags service workers registered with an overbroad scope | Yes |
+| [DatabaseConnectionStringPlaintextLogAudit](DatabaseConnectionStringPlaintextLogAudit/) | Flags connection failures logging credentials in plaintext | Yes |
+| [DNSAXFRPublicAccessAudit](DNSAXFRPublicAccessAudit/) | Flags DNS servers allowing unauthenticated AXFR zone transfer | Yes |
+| [OAuthDeviceCodeFlowPollingAudit](OAuthDeviceCodeFlowPollingAudit/) | Flags device flows not enforcing the issued polling interval | Yes |
+| [CloudCostOrphanedVolumeAudit](CloudCostOrphanedVolumeAudit/) | Flags volumes still billed after their instance was terminated | Yes |
+| [GitCredentialCacheTimeoutAudit](GitCredentialCacheTimeoutAudit/) | Flags credential cache timeouts exceeding the recommended max | Yes |
+| [SecretsTemplateInjectionAudit](SecretsTemplateInjectionAudit/) | Flags user input rendered through the secret-injection template engine | Yes |
+| [ContainerDistrolessBaseImageAudit](ContainerDistrolessBaseImageAudit/) | Flags production images with a full shell and package manager | Yes |
 
 ## Getting started
 
