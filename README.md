@@ -989,6 +989,29 @@ A growing collection of practical, self-contained AI agents built with Python, e
 | [GitCredentialCacheTimeoutAudit](GitCredentialCacheTimeoutAudit/) | Flags credential cache timeouts exceeding the recommended max | Yes |
 | [SecretsTemplateInjectionAudit](SecretsTemplateInjectionAudit/) | Flags user input rendered through the secret-injection template engine | Yes |
 | [ContainerDistrolessBaseImageAudit](ContainerDistrolessBaseImageAudit/) | Flags production images with a full shell and package manager | Yes |
+| [KafkaConsumerLagThresholdAudit](KafkaConsumerLagThresholdAudit/) | Flags Kafka consumer groups with excessive lag relative to throughput | Yes |
+| [S3BucketPublicAclAudit](S3BucketPublicAclAudit/) | Flags S3 buckets with public-read or public-write ACLs | Yes |
+| [GraphQLQueryDepthLimitAudit](GraphQLQueryDepthLimitAudit/) | Flags GraphQL servers without query depth limits | Yes |
+| [DNSZoneWildcardRecordAudit](DNSZoneWildcardRecordAudit/) | Flags DNS zones with unintentional wildcard records | Yes |
+| [TerraformStateUnencryptedBackendAudit](TerraformStateUnencryptedBackendAudit/) | Flags Terraform backends storing state without encryption | Yes |
+| [CronJobOverlapScheduleAudit](CronJobOverlapScheduleAudit/) | Flags cron jobs whose duration overlaps the next scheduled run | Yes |
+| [RedisEvictionPolicyMismatchAudit](RedisEvictionPolicyMismatchAudit/) | Flags Redis eviction policies mismatched with workload type | Yes |
+| [APIGatewayRateLimitBypassAudit](APIGatewayRateLimitBypassAudit/) | Flags API gateway routes where rate limiting can be bypassed | Yes |
+| [WebhookHmacVerificationGapAudit](WebhookHmacVerificationGapAudit/) | Flags webhook receivers that skip sender signature verification | Yes |
+| [LoadBalancerHealthCheckFlapAudit](LoadBalancerHealthCheckFlapAudit/) | Flags health checks too sensitive, causing backend flapping | Yes |
+| [ContainerReadOnlyRootFsAudit](ContainerReadOnlyRootFsAudit/) | Flags containers with an unnecessarily writable root filesystem | Yes |
+| [ElasticsearchShardAllocationAudit](ElasticsearchShardAllocationAudit/) | Flags indices with shard counts poorly suited to node count | Yes |
+| [OAuthRedirectUriWildcardAudit](OAuthRedirectUriWildcardAudit/) | Flags OAuth clients with wildcard or insecure redirect URIs | Yes |
+| [QueueMissingDeadLetterPathAudit](QueueMissingDeadLetterPathAudit/) | Flags message queues without a configured dead-letter queue | Yes |
+| [CertificatePinningStalenessAudit](CertificatePinningStalenessAudit/) | Flags certificate pins nearing expiry without a rotation plan | Yes |
+| [VirtualMachineSnapshotSprawlAudit](VirtualMachineSnapshotSprawlAudit/) | Flags VMs accumulating old snapshots that bloat storage | Yes |
+| [FeatureFlagDormantStateAudit](FeatureFlagDormantStateAudit/) | Flags feature flags stuck at a static rollout state for too long | Yes |
+| [DatabaseReplicaStalenessAudit](DatabaseReplicaStalenessAudit/) | Flags read replicas whose replication lag exceeds limits | Yes |
+| [IAMRoleTrustPolicyWildcardAudit](IAMRoleTrustPolicyWildcardAudit/) | Flags IAM role trust policies allowing wildcard principals | Yes |
+| [CDNCacheKeyQueryStringAudit](CDNCacheKeyQueryStringAudit/) | Flags CDN cache keys that ignore query strings that vary responses | Yes |
+| [BackupKeyRotationOverdueAudit](BackupKeyRotationOverdueAudit/) | Flags backup encryption keys overdue for rotation | Yes |
+| [ServiceMeshMTLSStrictModeAudit](ServiceMeshMTLSStrictModeAudit/) | Flags service mesh namespaces running permissive instead of strict mTLS | Yes |
+| [LogStoreRetentionShortfallAudit](LogStoreRetentionShortfallAudit/) | Flags log retention periods that fall short of compliance requirements | Yes |
 
 ## Getting started
 
