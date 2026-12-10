@@ -1012,6 +1012,34 @@ A growing collection of practical, self-contained AI agents built with Python, e
 | [BackupKeyRotationOverdueAudit](BackupKeyRotationOverdueAudit/) | Flags backup encryption keys overdue for rotation | Yes |
 | [ServiceMeshMTLSStrictModeAudit](ServiceMeshMTLSStrictModeAudit/) | Flags service mesh namespaces running permissive instead of strict mTLS | Yes |
 | [LogStoreRetentionShortfallAudit](LogStoreRetentionShortfallAudit/) | Flags log retention periods that fall short of compliance requirements | Yes |
+| [CORSWildcardCredentialsAudit](CORSWildcardCredentialsAudit/) | Flags CORS configs combining wildcard origin with credentials | Yes |
+| [GRPCDeadlinePropagationAudit](GRPCDeadlinePropagationAudit/) | Flags gRPC services that don't propagate deadlines downstream | Yes |
+| [KubernetesVoluntaryDrainExposureAudit](KubernetesVoluntaryDrainExposureAudit/) | Flags deployments without a PodDisruptionBudget | Yes |
+| [JWTAlgorithmConfusionAudit](JWTAlgorithmConfusionAudit/) | Flags JWT verification accepting 'none' or header-selected algorithms | Yes |
+| [AutoscalerCooldownThrashAudit](AutoscalerCooldownThrashAudit/) | Flags autoscaler cooldowns too short, causing thrashing | Yes |
+| [SQSVisibilityTimeoutMismatchAudit](SQSVisibilityTimeoutMismatchAudit/) | Flags SQS visibility timeouts shorter than processing time | Yes |
+| [StaticSiteCSPReportOnlyAudit](StaticSiteCSPReportOnlyAudit/) | Flags CSP left in report-only mode indefinitely | Yes |
+| [DockerComposeExposedDebugPortAudit](DockerComposeExposedDebugPortAudit/) | Flags debug/profiler ports exposed outside development | Yes |
+| [VPNSplitTunnelDataExfilAudit](VPNSplitTunnelDataExfilAudit/) | Flags split tunneling enabled for sensitive-data endpoints | Yes |
+| [GitLFSMissingTrackingAudit](GitLFSMissingTrackingAudit/) | Flags large binary files not tracked via Git LFS | Yes |
+| [PostgresLongRunningTransactionAudit](PostgresLongRunningTransactionAudit/) | Flags transactions open too long, blocking autovacuum | Yes |
+| [HelmChartDefaultCredentialsAudit](HelmChartDefaultCredentialsAudit/) | Flags Helm charts shipping hardcoded default credentials | Yes |
+| [SessionFixationTokenReuseAudit](SessionFixationTokenReuseAudit/) | Flags auth flows that don't rotate session tokens on login | Yes |
+| [EnvoyCircuitBreakerThresholdAudit](EnvoyCircuitBreakerThresholdAudit/) | Flags Envoy clusters without circuit breaker thresholds | Yes |
+| [AndroidManifestExportedComponentAudit](AndroidManifestExportedComponentAudit/) | Flags exported Android components with no intent filter or permission | Yes |
+| [NginxProxyBufferingSecretLeakAudit](NginxProxyBufferingSecretLeakAudit/) | Flags nginx configs logging upstream auth headers | Yes |
+| [CloudFunctionColdStartTimeoutAudit](CloudFunctionColdStartTimeoutAudit/) | Flags function timeouts too close to observed cold-start latency | Yes |
+| [ArtifactRegistryUnsignedImageAudit](ArtifactRegistryUnsignedImageAudit/) | Flags unsigned container images deployed to production | Yes |
+| [GitBranchProtectionBypassAudit](GitBranchProtectionBypassAudit/) | Flags branch protection allowing force pushes or admin bypass | Yes |
+| [RabbitMQQueueMirroringAudit](RabbitMQQueueMirroringAudit/) | Flags unmirrored classic queues in a clustered deployment | Yes |
+| [PythonPickleDeserializationAudit](PythonPickleDeserializationAudit/) | Flags pickle.loads used on untrusted or network input | Yes |
+| [AzureStorageSASTokenExpiryAudit](AzureStorageSASTokenExpiryAudit/) | Flags SAS tokens with excessive or no expiry | Yes |
+| [ChaosExperimentBlastRadiusAudit](ChaosExperimentBlastRadiusAudit/) | Flags chaos experiments with unbounded blast radius or no abort conditions | Yes |
+| [GraphDatabaseUnboundedTraversalAudit](GraphDatabaseUnboundedTraversalAudit/) | Flags graph traversals with no depth limit | Yes |
+| [CICDArtifactIntegrityAudit](CICDArtifactIntegrityAudit/) | Flags pipelines deploying artifacts without checksum verification | Yes |
+| [MultiTenantRowLevelSecurityAudit](MultiTenantRowLevelSecurityAudit/) | Flags multi-tenant tables without row-level security | Yes |
+| [EdgeFunctionColdPathSecretAudit](EdgeFunctionColdPathSecretAudit/) | Flags edge functions fetching secrets uncached on every invocation | Yes |
+| [ServerlessConcurrencyThrottleAudit](ServerlessConcurrencyThrottleAudit/) | Flags serverless functions without reserved concurrency limits | Yes |
 
 ## Getting started
 
