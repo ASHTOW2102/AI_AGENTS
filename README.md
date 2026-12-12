@@ -1057,6 +1057,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [ServerlessColdStartConcurrencyAudit](ServerlessColdStartConcurrencyAudit/) | Flags serverless functions experiencing more simultaneous cold starts than the configured concurrency ceiling | Yes |
 
+| [CDNOriginFailoverLatencyAudit](CDNOriginFailoverLatencyAudit/) | Flags CDN origin failover events whose latency exceeds the configured maximum | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
