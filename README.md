@@ -1115,6 +1115,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [ProxyHeaderSpoofingAttemptAudit](ProxyHeaderSpoofingAttemptAudit/) | Flags reverse proxies observing more spoofed forwarding header attempts than the acceptable threshold | Yes |
 
+| [ContainerImageVulnerabilityAgeAudit](ContainerImageVulnerabilityAgeAudit/) | Flags container images carrying a known vulnerability unpatched longer than policy allows | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
