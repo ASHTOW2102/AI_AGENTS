@@ -1089,6 +1089,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [MessageQueuePrefetchOverrunAudit](MessageQueuePrefetchOverrunAudit/) | Flags message queue consumers configured with a prefetch count above the safe processing capacity | Yes |
 
+| [GitRepoSizeThresholdAudit](GitRepoSizeThresholdAudit/) | Flags git repositories whose total size exceeds the recommended threshold for clone performance | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
