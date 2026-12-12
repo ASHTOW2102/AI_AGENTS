@@ -1047,6 +1047,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [TLSCipherSuiteWeakAudit](TLSCipherSuiteWeakAudit/) | Flags TLS listeners offering more weak cipher suites than the configured allowance | Yes |
 
+| [OAuthScopeOverreachAudit](OAuthScopeOverreachAudit/) | Flags OAuth clients granted more scopes than the application declares it needs | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
