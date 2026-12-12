@@ -1113,6 +1113,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [GitHookBypassFrequencyAudit](GitHookBypassFrequencyAudit/) | Flags repositories where pre-commit or pre-push hooks were bypassed more than the acceptable count in a week | Yes |
 
+| [ProxyHeaderSpoofingAttemptAudit](ProxyHeaderSpoofingAttemptAudit/) | Flags reverse proxies observing more spoofed forwarding header attempts than the acceptable threshold | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
