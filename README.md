@@ -1049,6 +1049,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [OAuthScopeOverreachAudit](OAuthScopeOverreachAudit/) | Flags OAuth clients granted more scopes than the application declares it needs | Yes |
 
+| [CronJobTimezoneMismatchAudit](CronJobTimezoneMismatchAudit/) | Flags scheduled jobs whose configured timezone offset drifts from the expected execution timezone | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
