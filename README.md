@@ -1067,6 +1067,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [ContainerImageLayerCountAudit](ContainerImageLayerCountAudit/) | Flags container images with more layers than the recommended maximum, slowing pulls and builds | Yes |
 
+| [HelmReleaseRollbackHistoryAudit](HelmReleaseRollbackHistoryAudit/) | Flags Helm releases retaining fewer stored revisions than required to support a safe rollback | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
