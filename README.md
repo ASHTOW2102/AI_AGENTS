@@ -1129,6 +1129,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [EdgeCacheHitRatioDropAudit](EdgeCacheHitRatioDropAudit/) | Flags edge cache deployments whose hit ratio has dropped more than the acceptable threshold | Yes |
 
+| [DistributedLockHoldTimeAudit](DistributedLockHoldTimeAudit/) | Flags distributed locks held longer than the safe maximum, risking contention or deadlock-like stalls | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
