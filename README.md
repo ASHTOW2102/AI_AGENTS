@@ -1093,6 +1093,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [ContainerRestartLoopAudit](ContainerRestartLoopAudit/) | Flags containers restarting more frequently than the threshold indicating a crash loop | Yes |
 
+| [LoadBalancerSSLTerminationLatencyAudit](LoadBalancerSSLTerminationLatencyAudit/) | Flags load balancer SSL termination whose handshake latency exceeds the configured maximum | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
