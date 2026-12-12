@@ -1083,6 +1083,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [CertificateAuthorityTrustChainLengthAudit](CertificateAuthorityTrustChainLengthAudit/) | Flags TLS certificate chains longer than the recommended maximum, risking validation issues on constrained clients | Yes |
 
+| [WebhookRetryBackoffCapAudit](WebhookRetryBackoffCapAudit/) | Flags webhook retry backoff configurations whose maximum delay exceeds the configured cap | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
