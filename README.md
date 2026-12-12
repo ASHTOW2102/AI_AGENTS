@@ -1053,6 +1053,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [LoadTestThrottleBypassAudit](LoadTestThrottleBypassAudit/) | Flags load test traffic that bypassed rate limiting via a test-only header more than the allowed count | Yes |
 
+| [SecretsManagerVersionPinAudit](SecretsManagerVersionPinAudit/) | Flags application configs pinned to a secrets manager version too far behind the latest rotation | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
