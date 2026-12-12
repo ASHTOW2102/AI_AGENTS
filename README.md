@@ -1137,6 +1137,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [APIGatewayVersionSunsetAudit](APIGatewayVersionSunsetAudit/) | Flags API gateway routes approaching sunset with less notice period remaining than policy requires | Yes |
 
+| [FeatureFlagRolloutStallAudit](FeatureFlagRolloutStallAudit/) | Flags feature flag rollouts that have stalled at a partial percentage longer than the acceptable period | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
