@@ -1121,6 +1121,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [SecretRotationLagAudit](SecretRotationLagAudit/) | Flags secrets that have gone unrotated longer than the configured maximum interval | Yes |
 
+| [QueueConsumerStarvationAudit](QueueConsumerStarvationAudit/) | Flags message queue consumer groups with more starved (idle while backlog exists) consumers than acceptable | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
