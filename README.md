@@ -1087,6 +1087,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [APIThrottleHeaderExposureAudit](APIThrottleHeaderExposureAudit/) | Flags API responses exposing more internal throttling headers than the allowed count | Yes |
 
+| [MessageQueuePrefetchOverrunAudit](MessageQueuePrefetchOverrunAudit/) | Flags message queue consumers configured with a prefetch count above the safe processing capacity | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
