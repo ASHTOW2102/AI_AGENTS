@@ -1059,6 +1059,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [CDNOriginFailoverLatencyAudit](CDNOriginFailoverLatencyAudit/) | Flags CDN origin failover events whose latency exceeds the configured maximum | Yes |
 
+| [WebSocketIdleTimeoutAudit](WebSocketIdleTimeoutAudit/) | Flags WebSocket connections left open idle longer than the configured timeout | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
