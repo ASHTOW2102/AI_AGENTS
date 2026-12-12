@@ -1075,6 +1075,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [KafkaTopicRetentionMismatchAudit](KafkaTopicRetentionMismatchAudit/) | Flags Kafka topics configured with retention shorter than downstream consumers require | Yes |
 
+| [S3LifecyclePolicyGapAudit](S3LifecyclePolicyGapAudit/) | Flags S3 buckets that have gone without a lifecycle policy review longer than the allowed period | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
