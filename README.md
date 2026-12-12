@@ -1091,6 +1091,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [GitRepoSizeThresholdAudit](GitRepoSizeThresholdAudit/) | Flags git repositories whose total size exceeds the recommended threshold for clone performance | Yes |
 
+| [ContainerRestartLoopAudit](ContainerRestartLoopAudit/) | Flags containers restarting more frequently than the threshold indicating a crash loop | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
