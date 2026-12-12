@@ -1101,6 +1101,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [ServiceAccountTokenExpiryAudit](ServiceAccountTokenExpiryAudit/) | Flags service account tokens nearing expiry without a confirmed renewal process | Yes |
 
+| [BackupRestoreTestCoverageAudit](BackupRestoreTestCoverageAudit/) | Flags backup systems that have gone too long since the last successful restore test | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
