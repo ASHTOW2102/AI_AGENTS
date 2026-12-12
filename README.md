@@ -1125,6 +1125,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [LoadShedderThresholdBreachAudit](LoadShedderThresholdBreachAudit/) | Flags load shedding systems dropping a higher percentage of requests than the acceptable threshold | Yes |
 
+| [APIKeyScopeCreepAudit](APIKeyScopeCreepAudit/) | Flags API keys that have accumulated more granted scopes than their original baseline | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
