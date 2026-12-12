@@ -1043,6 +1043,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [GitSubmoduleStalePinAudit](GitSubmoduleStalePinAudit/) | Flags git submodules pinned to a commit far behind the upstream default branch | Yes |
 
+| [DockerHealthcheckMissingIntervalAudit](DockerHealthcheckMissingIntervalAudit/) | Flags Docker container healthchecks configured with an interval too long to catch failures promptly | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
