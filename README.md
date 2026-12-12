@@ -1071,6 +1071,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [EnvoyRetryBudgetExhaustionAudit](EnvoyRetryBudgetExhaustionAudit/) | Flags Envoy clusters whose retry budget usage has exceeded the configured ceiling | Yes |
 
+| [RedisClusterSlotMigrationStallAudit](RedisClusterSlotMigrationStallAudit/) | Flags Redis cluster slot migrations that have stalled with more pending slots than expected | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
