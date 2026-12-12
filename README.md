@@ -1107,6 +1107,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [KubernetesResourceQuotaBreachAudit](KubernetesResourceQuotaBreachAudit/) | Flags Kubernetes namespaces whose resource quota usage has exceeded the safe operating threshold | Yes |
 
+| [TerraformDriftDetectionAudit](TerraformDriftDetectionAudit/) | Flags Terraform-managed infrastructure with more drifted resources than the acceptable threshold | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
