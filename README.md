@@ -1139,6 +1139,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [FeatureFlagRolloutStallAudit](FeatureFlagRolloutStallAudit/) | Flags feature flag rollouts that have stalled at a partial percentage longer than the acceptable period | Yes |
 
+| [DatabaseConnectionHandleLeakAudit](DatabaseConnectionHandleLeakAudit/) | Flags application processes accumulating more leaked database connection handles than acceptable | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
