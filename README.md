@@ -1051,6 +1051,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [CronJobTimezoneMismatchAudit](CronJobTimezoneMismatchAudit/) | Flags scheduled jobs whose configured timezone offset drifts from the expected execution timezone | Yes |
 
+| [LoadTestThrottleBypassAudit](LoadTestThrottleBypassAudit/) | Flags load test traffic that bypassed rate limiting via a test-only header more than the allowed count | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
