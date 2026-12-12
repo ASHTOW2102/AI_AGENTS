@@ -1117,6 +1117,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [ContainerImageVulnerabilityAgeAudit](ContainerImageVulnerabilityAgeAudit/) | Flags container images carrying a known vulnerability unpatched longer than policy allows | Yes |
 
+| [RateLimitHeaderInconsistencyAudit](RateLimitHeaderInconsistencyAudit/) | Flags API gateways returning rate-limit headers that disagree with actual throttling more than the acceptable count | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
