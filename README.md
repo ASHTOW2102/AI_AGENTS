@@ -1045,6 +1045,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [DockerHealthcheckMissingIntervalAudit](DockerHealthcheckMissingIntervalAudit/) | Flags Docker container healthchecks configured with an interval too long to catch failures promptly | Yes |
 
+| [TLSCipherSuiteWeakAudit](TLSCipherSuiteWeakAudit/) | Flags TLS listeners offering more weak cipher suites than the configured allowance | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
