@@ -1061,6 +1061,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [WebSocketIdleTimeoutAudit](WebSocketIdleTimeoutAudit/) | Flags WebSocket connections left open idle longer than the configured timeout | Yes |
 
+| [GraphQLBatchingAbuseAudit](GraphQLBatchingAbuseAudit/) | Flags GraphQL requests batching more queries per call than the configured abuse threshold | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
