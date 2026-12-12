@@ -1065,6 +1065,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [LogPIIFieldCountAudit](LogPIIFieldCountAudit/) | Flags log entries containing more unredacted PII fields than policy allows | Yes |
 
+| [ContainerImageLayerCountAudit](ContainerImageLayerCountAudit/) | Flags container images with more layers than the recommended maximum, slowing pulls and builds | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
