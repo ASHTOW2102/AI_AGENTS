@@ -1069,6 +1069,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [HelmReleaseRollbackHistoryAudit](HelmReleaseRollbackHistoryAudit/) | Flags Helm releases retaining fewer stored revisions than required to support a safe rollback | Yes |
 
+| [EnvoyRetryBudgetExhaustionAudit](EnvoyRetryBudgetExhaustionAudit/) | Flags Envoy clusters whose retry budget usage has exceeded the configured ceiling | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
