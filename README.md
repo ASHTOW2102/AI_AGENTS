@@ -1133,6 +1133,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [DatabaseConnectionBorrowTimeoutAudit](DatabaseConnectionBorrowTimeoutAudit/) | Flags connection pool checkouts that wait longer than the acceptable threshold to borrow a connection | Yes |
 
+| [DatabaseBTreeFragmentationAudit](DatabaseBTreeFragmentationAudit/) | Flags B-tree indexes whose fragmentation exceeds the threshold that degrades range scan performance | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
