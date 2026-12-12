@@ -1131,6 +1131,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [DistributedLockHoldTimeAudit](DistributedLockHoldTimeAudit/) | Flags distributed locks held longer than the safe maximum, risking contention or deadlock-like stalls | Yes |
 
+| [DatabaseConnectionBorrowTimeoutAudit](DatabaseConnectionBorrowTimeoutAudit/) | Flags connection pool checkouts that wait longer than the acceptable threshold to borrow a connection | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
