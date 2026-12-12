@@ -1127,6 +1127,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [APIKeyScopeCreepAudit](APIKeyScopeCreepAudit/) | Flags API keys that have accumulated more granted scopes than their original baseline | Yes |
 
+| [EdgeCacheHitRatioDropAudit](EdgeCacheHitRatioDropAudit/) | Flags edge cache deployments whose hit ratio has dropped more than the acceptable threshold | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
