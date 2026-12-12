@@ -1095,6 +1095,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [LoadBalancerSSLTerminationLatencyAudit](LoadBalancerSSLTerminationLatencyAudit/) | Flags load balancer SSL termination whose handshake latency exceeds the configured maximum | Yes |
 
+| [DNSTTLStalenessAudit](DNSTTLStalenessAudit/) | Flags DNS records configured with a TTL longer than recommended for records expected to change | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
