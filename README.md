@@ -1109,6 +1109,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [TerraformDriftDetectionAudit](TerraformDriftDetectionAudit/) | Flags Terraform-managed infrastructure with more drifted resources than the acceptable threshold | Yes |
 
+| [LogAggregationPipelineLagAudit](LogAggregationPipelineLagAudit/) | Flags log aggregation pipelines whose ingestion lag exceeds the threshold needed for timely alerting | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
