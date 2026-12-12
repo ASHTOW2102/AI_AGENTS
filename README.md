@@ -1085,6 +1085,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [WebhookRetryBackoffCapAudit](WebhookRetryBackoffCapAudit/) | Flags webhook retry backoff configurations whose maximum delay exceeds the configured cap | Yes |
 
+| [APIThrottleHeaderExposureAudit](APIThrottleHeaderExposureAudit/) | Flags API responses exposing more internal throttling headers than the allowed count | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
