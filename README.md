@@ -1105,6 +1105,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [APIDeprecationHeaderMissingAudit](APIDeprecationHeaderMissingAudit/) | Flags deprecated API endpoints missing the deprecation header on more routes than allowed | Yes |
 
+| [KubernetesResourceQuotaBreachAudit](KubernetesResourceQuotaBreachAudit/) | Flags Kubernetes namespaces whose resource quota usage has exceeded the safe operating threshold | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
