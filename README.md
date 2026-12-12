@@ -1041,6 +1041,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 | [EdgeFunctionColdPathSecretAudit](EdgeFunctionColdPathSecretAudit/) | Flags edge functions fetching secrets uncached on every invocation | Yes |
 | [ServerlessConcurrencyThrottleAudit](ServerlessConcurrencyThrottleAudit/) | Flags serverless functions without reserved concurrency limits | Yes |
 
+| [GitSubmoduleStalePinAudit](GitSubmoduleStalePinAudit/) | Flags git submodules pinned to a commit far behind the upstream default branch | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
