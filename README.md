@@ -1119,6 +1119,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [RateLimitHeaderInconsistencyAudit](RateLimitHeaderInconsistencyAudit/) | Flags API gateways returning rate-limit headers that disagree with actual throttling more than the acceptable count | Yes |
 
+| [SecretRotationLagAudit](SecretRotationLagAudit/) | Flags secrets that have gone unrotated longer than the configured maximum interval | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
