@@ -1135,6 +1135,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [DatabaseBTreeFragmentationAudit](DatabaseBTreeFragmentationAudit/) | Flags B-tree indexes whose fragmentation exceeds the threshold that degrades range scan performance | Yes |
 
+| [APIGatewayVersionSunsetAudit](APIGatewayVersionSunsetAudit/) | Flags API gateway routes approaching sunset with less notice period remaining than policy requires | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
