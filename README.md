@@ -1055,6 +1055,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [SecretsManagerVersionPinAudit](SecretsManagerVersionPinAudit/) | Flags application configs pinned to a secrets manager version too far behind the latest rotation | Yes |
 
+| [ServerlessColdStartConcurrencyAudit](ServerlessColdStartConcurrencyAudit/) | Flags serverless functions experiencing more simultaneous cold starts than the configured concurrency ceiling | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
