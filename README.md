@@ -1097,6 +1097,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [DNSTTLStalenessAudit](DNSTTLStalenessAudit/) | Flags DNS records configured with a TTL longer than recommended for records expected to change | Yes |
 
+| [CachePoisoningHeaderCountAudit](CachePoisoningHeaderCountAudit/) | Flags HTTP caches configured to vary on more unkeyed headers than is safe against cache poisoning | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
