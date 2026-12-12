@@ -1063,6 +1063,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [GraphQLBatchingAbuseAudit](GraphQLBatchingAbuseAudit/) | Flags GraphQL requests batching more queries per call than the configured abuse threshold | Yes |
 
+| [LogPIIFieldCountAudit](LogPIIFieldCountAudit/) | Flags log entries containing more unredacted PII fields than policy allows | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
