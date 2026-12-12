@@ -1079,6 +1079,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [IAMAccessKeyAgeAudit](IAMAccessKeyAgeAudit/) | Flags IAM access keys older than the organization's maximum rotation age | Yes |
 
+| [VPCFlowLogRetentionAudit](VPCFlowLogRetentionAudit/) | Flags VPC flow logs retained for fewer days than compliance requires | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
