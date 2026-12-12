@@ -1073,6 +1073,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [RedisClusterSlotMigrationStallAudit](RedisClusterSlotMigrationStallAudit/) | Flags Redis cluster slot migrations that have stalled with more pending slots than expected | Yes |
 
+| [KafkaTopicRetentionMismatchAudit](KafkaTopicRetentionMismatchAudit/) | Flags Kafka topics configured with retention shorter than downstream consumers require | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
