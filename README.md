@@ -1111,6 +1111,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [LogAggregationPipelineLagAudit](LogAggregationPipelineLagAudit/) | Flags log aggregation pipelines whose ingestion lag exceeds the threshold needed for timely alerting | Yes |
 
+| [GitHookBypassFrequencyAudit](GitHookBypassFrequencyAudit/) | Flags repositories where pre-commit or pre-push hooks were bypassed more than the acceptable count in a week | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
