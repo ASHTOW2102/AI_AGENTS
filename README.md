@@ -1123,6 +1123,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [QueueConsumerStarvationAudit](QueueConsumerStarvationAudit/) | Flags message queue consumer groups with more starved (idle while backlog exists) consumers than acceptable | Yes |
 
+| [LoadShedderThresholdBreachAudit](LoadShedderThresholdBreachAudit/) | Flags load shedding systems dropping a higher percentage of requests than the acceptable threshold | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
