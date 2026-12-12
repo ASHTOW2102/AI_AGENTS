@@ -1099,6 +1099,8 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [CachePoisoningHeaderCountAudit](CachePoisoningHeaderCountAudit/) | Flags HTTP caches configured to vary on more unkeyed headers than is safe against cache poisoning | Yes |
 
+| [ServiceAccountTokenExpiryAudit](ServiceAccountTokenExpiryAudit/) | Flags service account tokens nearing expiry without a confirmed renewal process | Yes |
+
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
