@@ -1141,6 +1141,11 @@ A growing collection of practical, self-contained AI agents built with Python, e
 
 | [DatabaseConnectionHandleLeakAudit](DatabaseConnectionHandleLeakAudit/) | Flags application processes accumulating more leaked database connection handles than acceptable | Yes |
 
+| [WebhookRetryBackoffMissingAudit](./WebhookRetryBackoffMissingAudit) | Flags outbound webhook delivery configs that retry on failure without any exponential backoff, risking a retry storm against a struggling receiver. |
+| [CacheStampedeProtectionMissingAudit](./CacheStampedeProtectionMissingAudit) | Flags cache entries with high read concurrency and no lock or early-refresh protection, risking a stampede on expiry. |
+| [ScheduledJobRunDurationOverlapAudit](./ScheduledJobRunDurationOverlapAudit) | Flags scheduled jobs whose typical run duration exceeds their scheduling interval, risking overlapping concurrent runs. |
+| [GraphQLNestedQueryDepthGuardAudit](./GraphQLNestedQueryDepthGuardAudit) | Flags GraphQL endpoints that accept deeply nested queries without a depth or complexity limit, a common denial-of-service vector. |
+| [SecretRotationOverdueAudit](./SecretRotationOverdueAudit) | Flags stored secrets (API keys, tokens, credentials) that have gone unrotated well past their configured rotation policy. |
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
