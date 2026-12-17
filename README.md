@@ -1146,6 +1146,16 @@ A growing collection of practical, self-contained AI agents built with Python, e
 | [ScheduledJobRunDurationOverlapAudit](./ScheduledJobRunDurationOverlapAudit) | Flags scheduled jobs whose typical run duration exceeds their scheduling interval, risking overlapping concurrent runs. |
 | [GraphQLNestedQueryDepthGuardAudit](./GraphQLNestedQueryDepthGuardAudit) | Flags GraphQL endpoints that accept deeply nested queries without a depth or complexity limit, a common denial-of-service vector. |
 | [SecretRotationOverdueAudit](./SecretRotationOverdueAudit) | Flags stored secrets (API keys, tokens, credentials) that have gone unrotated well past their configured rotation policy. |
+| [PaginationCursorLeakAudit](./PaginationCursorLeakAudit) | Flags paginated API endpoints that expose raw internal IDs or offsets as cursors instead of opaque tokens, leaking implementation details. |
+| [FeatureFlagOrphanedTargetingAudit](./FeatureFlagOrphanedTargetingAudit) | Flags feature flags whose targeting rules still reference a user segment or cohort that no longer exists. |
+| [DatabaseMigrationLockWaitAudit](./DatabaseMigrationLockWaitAudit) | Flags schema migrations that acquire a long-held table lock during peak traffic hours, risking a request pile-up. |
+| [APIRateLimitHeaderMissingAudit](./APIRateLimitHeaderMissingAudit) | Flags rate-limited API responses that omit standard rate-limit headers, leaving clients unable to back off intelligently. |
+| [BackgroundJobQueueStarvationAudit](./BackgroundJobQueueStarvationAudit) | Flags low-priority background job queues that have gone unprocessed for an extended stretch because higher-priority queues keep winning worker capacity. |
+| [TLSCertificateChainIncompleteAudit](./TLSCertificateChainIncompleteAudit) | Flags TLS endpoints serving a leaf certificate without the full intermediate chain, which breaks validation for some clients. |
+| [IdempotencyKeyReuseWindowAudit](./IdempotencyKeyReuseWindowAudit) | Flags write APIs whose idempotency-key retention window is shorter than typical client retry windows, allowing accidental duplicate writes. |
+| [LogPIIRedactionGapAudit](./LogPIIRedactionGapAudit) | Flags log fields known to carry personally identifiable information that are not passing through a redaction filter before being written. |
+| [ContainerBaseImageStalenessAudit](./ContainerBaseImageStalenessAudit) | Flags container images built on a base image that has fallen far behind the latest security-patched release of that base. |
+| [EventSchemaBackwardCompatibilityAudit](./EventSchemaBackwardCompatibilityAudit) | Flags event/message schema changes that remove or retype a field still consumed by an active downstream subscriber. |
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
