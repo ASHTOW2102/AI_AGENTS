@@ -1171,6 +1171,23 @@ A growing collection of practical, self-contained AI agents built with Python, e
 | [RetryAfterHeaderIgnoredAudit](./RetryAfterHeaderIgnoredAudit) | Flags HTTP clients that keep retrying immediately after a 429/503 response instead of honoring the server's Retry-After header. |
 | [SoftDeleteLeakageAudit](./SoftDeleteLeakageAudit) | Flags read queries against soft-deletable tables that forgot to filter out rows already marked deleted, surfacing stale data. |
 | [StaleFeatureFlagDefaultMismatchAudit](./StaleFeatureFlagDefaultMismatchAudit) | Flags feature flags whose hardcoded fallback default no longer matches the value the remote flag service has been serving for a long time, so an outage would silently flip behavior. |
+| [HardcodedIPAddressAudit](./HardcodedIPAddressAudit) | Flags source code that embeds a literal IP address instead of a configurable hostname, breaking portability and often bypassing TLS hostname verification. |
+| [AsyncTaskExceptionSwallowedAudit](./AsyncTaskExceptionSwallowedAudit) | Flags background async tasks whose exceptions are never observed or logged, so failures disappear silently. |
+| [DatabaseConnectionStringLoggedAudit](./DatabaseConnectionStringLoggedAudit) | Flags application logs that print a full database connection string, including embedded credentials, during startup or error handling. |
+| [RedirectOpenURLAudit](./RedirectOpenURLAudit) | Flags redirect endpoints that accept an arbitrary destination URL from user input without validating it against an allow-list. |
+| [BulkEmailUnsubscribeLinkMissingAudit](./BulkEmailUnsubscribeLinkMissingAudit) | Flags bulk/marketing email templates that omit a one-click unsubscribe link, risking spam complaints and compliance violations. |
+| [CSRFTokenScopeMismatchAudit](./CSRFTokenScopeMismatchAudit) | Flags state-changing form endpoints whose CSRF token is validated against a scope broader than the single form it was issued for. |
+| [WorkerAutoscalerCooldownMissingAudit](./WorkerAutoscalerCooldownMissingAudit) | Flags autoscaling groups with no scale-down cooldown period, which thrash workers up and down under bursty load. |
+| [FileUploadExtensionSpoofAudit](./FileUploadExtensionSpoofAudit) | Flags file-upload handlers that trust the client-supplied file extension or MIME type instead of inspecting actual file content. |
+| [MetricCardinalityExplosionAudit](./MetricCardinalityExplosionAudit) | Flags metrics whose label set includes a high-cardinality field (like user ID or request ID), which can blow up a time-series database. |
+| [SunsetAPIVersionHeaderGapAudit](./SunsetAPIVersionHeaderGapAudit) | Flags API versions marked internally as deprecated that do not send a Deprecation/Sunset header, leaving clients unaware. |
+| [ServiceAccountKeyNeverExpiresAudit](./ServiceAccountKeyNeverExpiresAudit) | Flags machine/service-account credentials issued without any expiration date, meaning a leaked key stays valid forever. |
+| [ClientSideFeatureGateTrustAudit](./ClientSideFeatureGateTrustAudit) | Flags security- or billing-sensitive feature gates that are enforced only on the client, letting a modified client bypass them entirely. |
+| [DatabaseDefaultCredentialAudit](./DatabaseDefaultCredentialAudit) | Flags database instances still running with a vendor-default username/password combination. |
+| [PartialOutageSilentDegradationAudit](./PartialOutageSilentDegradationAudit) | Flags services that fall back to cached or default data during a dependency outage without raising any alert, masking real degradation. |
+| [WebsocketOriginValidationMissingAudit](./WebsocketOriginValidationMissingAudit) | Flags WebSocket endpoints that accept upgrade requests without validating the Origin header, exposing them to cross-site WebSocket hijacking. |
+| [BatchJobPartialFailureMaskingAudit](./BatchJobPartialFailureMaskingAudit) | Flags batch jobs that report overall success even when a subset of individual items failed, masking partial failures from monitoring. |
+| [StaleFeatureUsageAnalyticsAudit](./StaleFeatureUsageAnalyticsAudit) | Flags product features still shipped and maintained despite near-zero usage over a sustained measurement window. |
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
