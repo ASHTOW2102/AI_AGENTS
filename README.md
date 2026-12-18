@@ -1156,6 +1156,21 @@ A growing collection of practical, self-contained AI agents built with Python, e
 | [LogPIIRedactionGapAudit](./LogPIIRedactionGapAudit) | Flags log fields known to carry personally identifiable information that are not passing through a redaction filter before being written. |
 | [ContainerBaseImageStalenessAudit](./ContainerBaseImageStalenessAudit) | Flags container images built on a base image that has fallen far behind the latest security-patched release of that base. |
 | [EventSchemaBackwardCompatibilityAudit](./EventSchemaBackwardCompatibilityAudit) | Flags event/message schema changes that remove or retype a field still consumed by an active downstream subscriber. |
+| [PostLoginSessionTokenReissueGapAudit](./PostLoginSessionTokenReissueGapAudit) | Flags login flows that keep the pre-authentication session token instead of issuing a fresh one on successful login. |
+| [BulkExportRateAnomalyAudit](./BulkExportRateAnomalyAudit) | Flags accounts whose data-export volume suddenly spikes far beyond their historical baseline, a common sign of data exfiltration. |
+| [DeadCodeFeatureFlagAudit](./DeadCodeFeatureFlagAudit) | Flags feature flags that have been at 100% rollout for a long time but still gate live code, meaning the flag and its dead branch should have been removed. |
+| [CORSCredentialedWildcardOriginAudit](./CORSCredentialedWildcardOriginAudit) | Flags CORS configurations that combine a wildcard allowed-origin with credentialed requests, which browsers forbid for good reason but misconfigured proxies sometimes still allow. |
+| [DuplicateNotificationSuppressionAudit](./DuplicateNotificationSuppressionAudit) | Flags notification channels that lack deduplication, letting the same event re-trigger repeated alerts to the same user. |
+| [APIKeyScopeOverreachAudit](./APIKeyScopeOverreachAudit) | Flags issued API keys whose granted permission scope is far broader than what their actual call history has ever used. |
+| [ThumbnailGenerationBombAudit](./ThumbnailGenerationBombAudit) | Flags image-processing pipelines that lack a decompressed-size guard, leaving them exposed to decompression-bomb-style resource exhaustion. |
+| [ConfigDriftAcrossEnvironmentsAudit](./ConfigDriftAcrossEnvironmentsAudit) | Flags configuration keys that differ unexpectedly between staging and production without a recorded justification. |
+| [OrphanedDNSRecordAudit](./OrphanedDNSRecordAudit) | Flags DNS records still pointing at an endpoint or service that has since been decommissioned, a common setup for subdomain takeover. |
+| [BulkDeleteConfirmationGapAudit](./BulkDeleteConfirmationGapAudit) | Flags bulk-delete operations exposed in an admin UI or API that lack a confirmation step or dry-run preview. |
+| [TimezoneAmbiguousSchedulingAudit](./TimezoneAmbiguousSchedulingAudit) | Flags scheduled tasks or reminders stored as naive local times without a timezone, which silently shift during daylight-saving transitions. |
+| [CheckoutPageScriptIntegrityGapAudit](./CheckoutPageScriptIntegrityGapAudit) | Flags third-party scripts loaded on a page without a subresource integrity hash, letting a compromised CDN inject arbitrary code. |
+| [RetryAfterHeaderIgnoredAudit](./RetryAfterHeaderIgnoredAudit) | Flags HTTP clients that keep retrying immediately after a 429/503 response instead of honoring the server's Retry-After header. |
+| [SoftDeleteLeakageAudit](./SoftDeleteLeakageAudit) | Flags read queries against soft-deletable tables that forgot to filter out rows already marked deleted, surfacing stale data. |
+| [StaleFeatureFlagDefaultMismatchAudit](./StaleFeatureFlagDefaultMismatchAudit) | Flags feature flags whose hardcoded fallback default no longer matches the value the remote flag service has been serving for a long time, so an outage would silently flip behavior. |
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
