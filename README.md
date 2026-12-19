@@ -1188,6 +1188,21 @@ A growing collection of practical, self-contained AI agents built with Python, e
 | [WebsocketOriginValidationMissingAudit](./WebsocketOriginValidationMissingAudit) | Flags WebSocket endpoints that accept upgrade requests without validating the Origin header, exposing them to cross-site WebSocket hijacking. |
 | [BatchJobPartialFailureMaskingAudit](./BatchJobPartialFailureMaskingAudit) | Flags batch jobs that report overall success even when a subset of individual items failed, masking partial failures from monitoring. |
 | [StaleFeatureUsageAnalyticsAudit](./StaleFeatureUsageAnalyticsAudit) | Flags product features still shipped and maintained despite near-zero usage over a sustained measurement window. |
+| [JWTAlgorithmPinningGapAudit](./JWTAlgorithmPinningGapAudit) | Flags JWT verification code that accepts the algorithm named in the token header instead of pinning an expected algorithm, enabling alg-confusion attacks (e.g. RS256 downgraded to HS256). |
+| [DatabaseSeedScriptSecretAudit](./DatabaseSeedScriptSecretAudit) | Flags database seed/fixture scripts that insert real-looking credentials or API keys instead of clearly fake placeholder values. |
+| [LongPollingConnectionLeakAudit](./LongPollingConnectionLeakAudit) | Flags long-polling HTTP connections that never get an enforced server-side timeout, letting abandoned clients hold connections open indefinitely. |
+| [AdminPanelDefaultPathAudit](./AdminPanelDefaultPathAudit) | Flags admin or debug panels still reachable at a well-known default path with no additional access restriction. |
+| [RaceConditionDoubleSpendAudit](./RaceConditionDoubleSpendAudit) | Flags balance-deduction code paths that read-then-write a balance without a row lock or atomic decrement, enabling a double-spend race. |
+| [StaleCacheInvalidationFanoutAudit](./StaleCacheInvalidationFanoutAudit) | Flags cache invalidation logic that only clears a single key when the underlying change actually affects several derived cache keys, leaving the rest stale. |
+| [GitHistorySecretLeakAudit](./GitHistorySecretLeakAudit) | Flags git repositories where a secret found in the current codebase still exists in an earlier commit even after being 'removed' in a later one, meaning history rewrite or rotation is required. |
+| [MobileAppCertificatePinningMissingAudit](./MobileAppCertificatePinningMissingAudit) | Flags mobile app network clients that skip TLS certificate pinning for endpoints carrying authentication tokens or payment data. |
+| [DistributedTraceContextDropAudit](./DistributedTraceContextDropAudit) | Flags service boundaries that fail to propagate the distributed trace context header, breaking end-to-end tracing for that hop. |
+| [ExportedDataAnonymizationGapAudit](./ExportedDataAnonymizationGapAudit) | Flags analytics or research data exports that retain directly identifying fields instead of the anonymized/pseudonymized versions the export policy requires. |
+| [LoadTestDataPollutionAudit](./LoadTestDataPollutionAudit) | Flags load-testing jobs that write synthetic data into a database without a clear marker, risking pollution of production analytics. |
+| [ServerSideRequestForgeryTargetAudit](./ServerSideRequestForgeryTargetAudit) | Flags server-side fetch/webhook-delivery code that resolves a user-supplied URL without blocking internal/metadata-service address ranges, exposing an SSRF path. |
+| [ConcurrentFileWriteCorruptionAudit](./ConcurrentFileWriteCorruptionAudit) | Flags file-write code paths lacking atomic write-and-rename semantics, risking a torn/corrupted file if two writers race. |
+| [OnCallPagerFatigueAudit](./OnCallPagerFatigueAudit) | Flags on-call rotations whose page volume is so high over a recent window that it risks alert fatigue and missed real incidents. |
+| [ArchiveExtractionPathTraversalAudit](./ArchiveExtractionPathTraversalAudit) | Flags archive-extraction code (zip/tar) that writes entries using their raw path without rejecting '../' traversal segments. |
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
