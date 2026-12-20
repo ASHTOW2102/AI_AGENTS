@@ -1203,6 +1203,25 @@ A growing collection of practical, self-contained AI agents built with Python, e
 | [ConcurrentFileWriteCorruptionAudit](./ConcurrentFileWriteCorruptionAudit) | Flags file-write code paths lacking atomic write-and-rename semantics, risking a torn/corrupted file if two writers race. |
 | [OnCallPagerFatigueAudit](./OnCallPagerFatigueAudit) | Flags on-call rotations whose page volume is so high over a recent window that it risks alert fatigue and missed real incidents. |
 | [ArchiveExtractionPathTraversalAudit](./ArchiveExtractionPathTraversalAudit) | Flags archive-extraction code (zip/tar) that writes entries using their raw path without rejecting '../' traversal segments. |
+| [ProtoFieldNumberReuseAudit](./ProtoFieldNumberReuseAudit) | Flags Protocol Buffer schema changes that reuse a previously deleted field number, which silently corrupts data for clients on an older schema version. |
+| [LoadBalancerHealthCheckFalsePositiveAudit](./LoadBalancerHealthCheckFalsePositiveAudit) | Flags load-balancer health checks that only ping a shallow liveness endpoint instead of a deep check, so a backend with a broken dependency still gets traffic routed to it. |
+| [PasswordResetTokenLeakViaReferrerAudit](./PasswordResetTokenLeakViaReferrerAudit) | Flags password-reset pages that embed the reset token in the URL query string while also loading third-party resources, letting the token leak through the Referer header. |
+| [BulkAPIResponsePaginationMissingAudit](./BulkAPIResponsePaginationMissingAudit) | Flags list-returning API endpoints with no pagination at all, risking unbounded response sizes as the underlying table grows. |
+| [EnvironmentVariableInjectionAudit](./EnvironmentVariableInjectionAudit) | Flags process-spawning code that forwards user-controlled input into a child process's environment variables without sanitization. |
+| [MultiTenantRowLevelSecurityGapAudit](./MultiTenantRowLevelSecurityGapAudit) | Flags multi-tenant database tables whose queries rely solely on application-layer tenant filtering with no database-level row security as a backstop. |
+| [AsyncIteratorResourceCleanupAudit](./AsyncIteratorResourceCleanupAudit) | Flags async generators/iterators that hold an open resource (file, connection) but never close it if the consumer breaks out early. |
+| [SearchIndexFreshnessSLABreachAudit](./SearchIndexFreshnessSLABreachAudit) | Flags search indexes whose last successful reindex is older than the freshness SLA the product promises users. |
+| [PushNotificationTokenStaleAudit](./PushNotificationTokenStaleAudit) | Flags device push-notification tokens that have been invalid for a long time but are still targeted by every send, wasting throughput and skewing delivery metrics. |
+| [DatabaseReadReplicaStaleReadAudit](./DatabaseReadReplicaStaleReadAudit) | Flags read traffic routed to a replica whose replication lag exceeds the consistency window the calling feature actually requires. |
+| [IaCStateBackendEncryptionGapAudit](./IaCStateBackendEncryptionGapAudit) | Flags infrastructure-as-code remote state backends that store state (often containing secrets) without encryption at rest. |
+| [ChatbotPromptInjectionBoundaryAudit](./ChatbotPromptInjectionBoundaryAudit) | Flags chatbot system-prompt assembly that concatenates untrusted user or document content directly next to instructions with no delimiter, making prompt injection easier. |
+| [ForeignKeyColumnIndexGapAudit](./ForeignKeyColumnIndexGapAudit) | Flags foreign-key columns that have no supporting index, making every join or cascade-delete on them a full table scan. |
+| [OutboundEmailSPFAlignmentAudit](./OutboundEmailSPFAlignmentAudit) | Flags sending domains whose SPF record does not include the mail service actually being used to send, which drives deliverability failures and makes spoofing easier to not get flagged. |
+| [ContainerUnnecessaryPrivilegeAudit](./ContainerUnnecessaryPrivilegeAudit) | Flags container definitions running in privileged mode or with excessive Linux capabilities when the workload does not need host device access. |
+| [BillingUsageMeteringGapAudit](./BillingUsageMeteringGapAudit) | Flags billable API calls that bypass the usage-metering pipeline under certain code paths, causing undercounted customer usage. |
+| [StaticSiteCacheBustingMissingAudit](./StaticSiteCacheBustingMissingAudit) | Flags static asset references (JS/CSS bundles) served without a content hash or version query string, causing stale assets to stick around behind a CDN after a deploy. |
+| [InternalToolAuthenticationBypassAudit](./InternalToolAuthenticationBypassAudit) | Flags internal admin/ops tools that rely solely on network-location trust (VPN/IP allowlist) with no application-level authentication, so a compromised internal host gets full access. |
+| [GracefulShutdownDrainMissingAudit](./GracefulShutdownDrainMissingAudit) | Flags services that terminate on a shutdown signal without draining in-flight requests first, causing dropped connections during every deploy or autoscale-down event. |
 ## Getting started
 
 Clone the repository, choose an agent directory, and follow that agent's README.
